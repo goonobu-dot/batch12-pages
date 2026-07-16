@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takeout Quit</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fdfaf5;
+    --text: #2b1e14;
+    --muted: #7a6a58;
+    --accent: #a4551a;
+    --accent-soft: #f3e6d8;
+    --border: #e6d8c6;
+    --link: #8a4514;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1410;
+      --text: #f1e7da;
+      --muted: #b7a58e;
+      --accent: #e0975a;
+      --accent-soft: #2c2118;
+      --border: #3a2c20;
+      --link: #f0ac6f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    line-height: 1.85;
+    color: var(--text);
+    background: var(--bg);
+    text-align: center;
+  }
+  h1 { color: var(--accent); font-size: 1.9em; margin-bottom: 4px; }
+  p.tagline { color: var(--muted); font-size: 1.08em; }
+  ul.features { text-align: left; max-width: 480px; margin: 32px auto; color: var(--text); }
+  li { margin-bottom: 0.5em; }
+  nav.links {
+    margin-top: 32px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+  nav.links a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  nav.links a:hover { background: var(--accent-soft); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<h1>Takeout Quit</h1>
+<p class="tagline">Build a Cook Streak. Surf the craving to order in. Bank the money you skip.</p>
+
+<ul class="features">
+  <li><strong>Cook Streak</strong> — a calendar heatmap of every night you cooked at home</li>
+  <li><strong>Tonight check-in</strong> — log cooked at home / ate out / delivery in one tap</li>
+  <li><strong>Craving Surf</strong> — a 90-second breathing timer for the moment you reach for a delivery app</li>
+  <li><strong>Savings</strong> — every skipped order banks your average order amount, instantly</li>
+  <li><strong>My Whys</strong> — up to 5 personal reason photo cards</li>
+</ul>
+
+<p class="tagline">Free to try for 7 days. One-time unlock, no subscription. Fully offline — your data never leaves your device.</p>
+
+<nav class="links">
+  <a href="support.html">Support</a>
+  <a href="privacy.html">Privacy Policy</a>
+</nav>
+
+<footer>Takeout Quit</footer>
+</body>
+</html>
